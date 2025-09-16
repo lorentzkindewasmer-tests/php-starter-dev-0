@@ -1,0 +1,6 @@
+kind: wasmer.io/App.v0
+name: php-starter-dev-0
+owner: lorentzkindewasmer-tests
+package: .
+scaling:
+  mode: single_concurrency
